@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-05",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        0,
+        7,
+        8,
+        5,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        5,
+        9,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        6,
+        0,
+        5,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        7,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        4,
+        0,
+        0,
+        0,
+        9,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        7,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        1,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        1,
+        8,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        4,
+        6,
+        7,
+        8,
+        5,
+        2,
+        9,
+        3,
+        1
+      ],
+      [
+        5,
+        9,
+        3,
+        7,
+        6,
+        1,
+        4,
+        2,
+        8
+      ],
+      [
+        2,
+        8,
+        1,
+        9,
+        4,
+        3,
+        6,
+        5,
+        7
+      ],
+      [
+        8,
+        3,
+        9,
+        6,
+        7,
+        5,
+        2,
+        1,
+        4
+      ],
+      [
+        1,
+        7,
+        2,
+        3,
+        8,
+        4,
+        5,
+        6,
+        9
+      ],
+      [
+        6,
+        4,
+        5,
+        2,
+        1,
+        9,
+        7,
+        8,
+        3
+      ],
+      [
+        9,
+        2,
+        6,
+        4,
+        3,
+        8,
+        1,
+        7,
+        5
+      ],
+      [
+        3,
+        5,
+        4,
+        1,
+        2,
+        7,
+        8,
+        9,
+        6
+      ],
+      [
+        7,
+        1,
+        8,
+        5,
+        9,
+        6,
+        3,
+        4,
+        2
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1down",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "down",
+        "length": 3,
+        "answer": "RUB",
+        "clue": "To press and move back and forth"
+      },
+      {
+        "id": "2across",
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "LEG",
+        "clue": "Limb used for walking"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "LEGAL",
+        "clue": "Permitted by law"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "direction": "down",
+        "length": 4,
+        "answer": "EDIT",
+        "clue": "To revise text"
+      },
+      {
+        "id": "4across",
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "USED",
+        "clue": "Not new"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "direction": "down",
+        "length": 4,
+        "answer": "SELL",
+        "clue": "To exchange for money"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "BEGIN",
+        "clue": "To start"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 4,
+        "direction": "down",
+        "length": 3,
+        "answer": "NEW",
+        "clue": "Not old"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "LATE",
+        "clue": "Not on time"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "ILL",
+        "clue": "Sick"
+      }
+    ],
+    "solution_grid": [
+      [
+        "R",
+        "#",
+        "L",
+        "E",
+        "G"
+      ],
+      [
+        "U",
+        "S",
+        "E",
+        "D",
+        "#"
+      ],
+      [
+        "B",
+        "E",
+        "G",
+        "I",
+        "N"
+      ],
+      [
+        "#",
+        "L",
+        "A",
+        "T",
+        "E"
+      ],
+      [
+        "I",
+        "L",
+        "L",
+        "#",
+        "W"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Water falling from clouds, held in the athlete trained hard every morning (4)",
+        "answer": "RAIN",
+        "wordplay_type": "hidden_word",
+        "explanation": "RAIN is hidden in \"the athlete trained hard every morning\" (letters 12-15 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Excessively proud, oddly arranged: vina (4)",
+        "answer": "VAIN",
+        "wordplay_type": "anagram",
+        "explanation": "\"vina\" is an anagram of VAIN (the word \"oddly arranged\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Measuring stick; also Monarch or leader (5)",
+        "answer": "RULER",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Measuring stick\" and \"Monarch or leader\" are definitions of RULER."
+      },
+      {
+        "clue": "Outer boundary, part of the accountant balanced the monthly ledger (4)",
+        "answer": "EDGE",
+        "wordplay_type": "hidden_word",
+        "explanation": "EDGE is hidden in \"the accountant balanced the monthly ledger\" (letters 33-36 of the phrase with spaces removed)."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Weather phenomena",
+        "words": [
+          "RAIN",
+          "HAIL",
+          "FOG",
+          "SLEET"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "School subjects",
+        "words": [
+          "MATH",
+          "SCIENCE",
+          "HISTORY",
+          "ART"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Board games",
+        "words": [
+          "CHESS",
+          "MONOPOLY",
+          "SCRABBLE",
+          "CLUEDO"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Tree nuts",
+        "words": [
+          "ALMOND",
+          "CASHEW",
+          "PECAN",
+          "WALNUT"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
