@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-11",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        9,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        7,
+        5,
+        0,
+        0,
+        4,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        6,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        4,
+        7,
+        0,
+        2,
+        9,
+        5,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        1,
+        0,
+        8,
+        7,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        8,
+        4,
+        1,
+        9,
+        5,
+        7,
+        2,
+        6,
+        3
+      ],
+      [
+        7,
+        9,
+        6,
+        4,
+        2,
+        3,
+        8,
+        1,
+        5
+      ],
+      [
+        3,
+        2,
+        5,
+        8,
+        6,
+        1,
+        9,
+        4,
+        7
+      ],
+      [
+        6,
+        3,
+        7,
+        5,
+        1,
+        2,
+        4,
+        9,
+        8
+      ],
+      [
+        2,
+        5,
+        9,
+        6,
+        8,
+        4,
+        3,
+        7,
+        1
+      ],
+      [
+        1,
+        8,
+        4,
+        3,
+        7,
+        9,
+        6,
+        5,
+        2
+      ],
+      [
+        9,
+        1,
+        2,
+        7,
+        3,
+        6,
+        5,
+        8,
+        4
+      ],
+      [
+        4,
+        7,
+        8,
+        2,
+        9,
+        5,
+        1,
+        3,
+        6
+      ],
+      [
+        5,
+        6,
+        3,
+        1,
+        4,
+        8,
+        7,
+        2,
+        9
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "SAFE",
+        "clue": "Free from danger, or a lockbox"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "ALONE",
+        "clue": "By oneself"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "direction": "down",
+        "length": 3,
+        "answer": "FAN",
+        "clue": "Device that cools you off"
+      },
+      {
+        "id": "4down",
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "direction": "down",
+        "length": 4,
+        "answer": "EDGE",
+        "clue": "Outer boundary"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 0,
+        "direction": "down",
+        "length": 4,
+        "answer": "PASS",
+        "clue": "To go by, or to succeed a test"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 1,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "LAD",
+        "clue": "Young man"
+      },
+      {
+        "id": "7across",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "ALONG",
+        "clue": "In line with"
+      },
+      {
+        "id": "8down",
+        "number": 8,
+        "row": 2,
+        "col": 1,
+        "direction": "down",
+        "length": 3,
+        "answer": "LOT",
+        "clue": "A great deal, or a parcel of land"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 3,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "SON",
+        "clue": "Male child"
+      },
+      {
+        "id": "10across",
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "STEM",
+        "clue": "Plant's main stalk"
+      }
+    ],
+    "solution_grid": [
+      [
+        "#",
+        "S",
+        "A",
+        "F",
+        "E"
+      ],
+      [
+        "P",
+        "#",
+        "L",
+        "A",
+        "D"
+      ],
+      [
+        "A",
+        "L",
+        "O",
+        "N",
+        "G"
+      ],
+      [
+        "S",
+        "O",
+        "N",
+        "#",
+        "E"
+      ],
+      [
+        "S",
+        "T",
+        "E",
+        "M",
+        "#"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Bound pages you read, confused: okob (4)",
+        "answer": "BOOK",
+        "wordplay_type": "anagram",
+        "explanation": "\"okob\" is an anagram of BOOK (the word \"confused\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Should, some of a curious raccoon rummaged through the trash (5)",
+        "answer": "OUGHT",
+        "wordplay_type": "hidden_word",
+        "explanation": "OUGHT is hidden in \"a curious raccoon rummaged through the trash\" (letters 27-31 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "A sports trainer; also A long-distance bus (5)",
+        "answer": "COACH",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"A sports trainer\" and \"A long-distance bus\" are definitions of COACH."
+      },
+      {
+        "clue": "Visitor, all over the place: utseg (5)",
+        "answer": "GUEST",
+        "wordplay_type": "anagram",
+        "explanation": "\"utseg\" is an anagram of GUEST (the word \"all over the place\" signals the letters are rearranged)."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Types of clouds",
+        "words": [
+          "CUMULUS",
+          "STRATUS",
+          "CIRRUS",
+          "NIMBUS"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Musical instruments",
+        "words": [
+          "PIANO",
+          "VIOLIN",
+          "GUITAR",
+          "TRUMPET"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Types of bread",
+        "words": [
+          "RYE",
+          "SOURDOUGH",
+          "BAGUETTE",
+          "PITA"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Types of shoes",
+        "words": [
+          "SNEAKER",
+          "SANDAL",
+          "BOOT",
+          "LOAFER"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
