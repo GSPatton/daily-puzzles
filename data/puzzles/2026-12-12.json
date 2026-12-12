@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-12",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        9,
+        0,
+        8,
+        0,
+        0,
+        0,
+        1,
+        0,
+        7
+      ],
+      [
+        0,
+        6,
+        3,
+        1,
+        5,
+        0,
+        0,
+        9,
+        2
+      ],
+      [
+        8,
+        2,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        8
+      ],
+      [
+        2,
+        8,
+        9,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        5,
+        0,
+        0,
+        9,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        6,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        4,
+        1,
+        2,
+        3,
+        9,
+        7,
+        8,
+        6,
+        5
+      ],
+      [
+        9,
+        5,
+        8,
+        2,
+        4,
+        6,
+        1,
+        3,
+        7
+      ],
+      [
+        7,
+        6,
+        3,
+        1,
+        5,
+        8,
+        4,
+        9,
+        2
+      ],
+      [
+        8,
+        2,
+        1,
+        6,
+        7,
+        4,
+        3,
+        5,
+        9
+      ],
+      [
+        3,
+        9,
+        7,
+        8,
+        2,
+        5,
+        6,
+        1,
+        4
+      ],
+      [
+        6,
+        4,
+        5,
+        9,
+        1,
+        3,
+        7,
+        2,
+        8
+      ],
+      [
+        2,
+        8,
+        9,
+        4,
+        3,
+        1,
+        5,
+        7,
+        6
+      ],
+      [
+        1,
+        7,
+        4,
+        5,
+        6,
+        2,
+        9,
+        8,
+        3
+      ],
+      [
+        5,
+        3,
+        6,
+        7,
+        8,
+        9,
+        2,
+        4,
+        1
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "PLAY",
+        "clue": "To have fun, or a stage production"
+      },
+      {
+        "id": "1down",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "down",
+        "length": 4,
+        "answer": "POST",
+        "clue": "Mail, or an upright pole"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 3,
+        "answer": "LIT",
+        "clue": "Turned on, or past tense of light"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "ALONE",
+        "clue": "By oneself"
+      },
+      {
+        "id": "4across",
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "OIL",
+        "clue": "Slippery liquid used for cooking or fuel"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "direction": "down",
+        "length": 4,
+        "answer": "BEND",
+        "clue": "To curve"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "STORE",
+        "clue": "Shop, or to save for later"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 3,
+        "direction": "down",
+        "length": 3,
+        "answer": "RUN",
+        "clue": "To move fast on foot"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "NUN",
+        "clue": "Religious sister"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "LEND",
+        "clue": "To loan"
+      }
+    ],
+    "solution_grid": [
+      [
+        "P",
+        "L",
+        "A",
+        "Y",
+        "#"
+      ],
+      [
+        "O",
+        "I",
+        "L",
+        "#",
+        "B"
+      ],
+      [
+        "S",
+        "T",
+        "O",
+        "R",
+        "E"
+      ],
+      [
+        "T",
+        "#",
+        "N",
+        "U",
+        "N"
+      ],
+      [
+        "#",
+        "L",
+        "E",
+        "N",
+        "D"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Group of grazing animals, in a mess: redh (4)",
+        "answer": "HERD",
+        "wordplay_type": "anagram",
+        "explanation": "\"redh\" is an anagram of HERD (the word \"in a mess\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Vessel for ashes or coffee, buried in our neighbor built a wooden fence (3)",
+        "answer": "URN",
+        "wordplay_type": "hidden_word",
+        "explanation": "URN is hidden in \"our neighbor built a wooden fence\" (letters 2-4 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Tree's outer covering; also Sound a dog makes (4)",
+        "answer": "BARK",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Tree's outer covering\" and \"Sound a dog makes\" are definitions of BARK."
+      },
+      {
+        "clue": "Row of bushes, gone wrong: gheed (5)",
+        "answer": "HEDGE",
+        "wordplay_type": "anagram",
+        "explanation": "\"gheed\" is an anagram of HEDGE (the word \"gone wrong\" signals the letters are rearranged)."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Zodiac signs",
+        "words": [
+          "ARIES",
+          "TAURUS",
+          "GEMINI",
+          "LEO"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Board games",
+        "words": [
+          "CHESS",
+          "MONOPOLY",
+          "SCRABBLE",
+          "CLUEDO"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "___light",
+        "words": [
+          "MOON",
+          "SUN",
+          "DAY",
+          "LIME"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Tree nuts",
+        "words": [
+          "ALMOND",
+          "CASHEW",
+          "PECAN",
+          "WALNUT"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
