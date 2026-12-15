@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-15",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        2,
+        0,
+        0,
+        1,
+        9,
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        6,
+        5,
+        4
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        5,
+        0,
+        7,
+        0,
+        8,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        5,
+        0,
+        0,
+        1,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        6,
+        0
+      ],
+      [
+        0,
+        6,
+        4,
+        9,
+        0,
+        0,
+        8,
+        0,
+        5
+      ]
+    ],
+    "solution": [
+      [
+        6,
+        2,
+        5,
+        4,
+        1,
+        9,
+        3,
+        7,
+        8
+      ],
+      [
+        3,
+        9,
+        1,
+        8,
+        2,
+        7,
+        6,
+        5,
+        4
+      ],
+      [
+        4,
+        8,
+        7,
+        3,
+        5,
+        6,
+        9,
+        1,
+        2
+      ],
+      [
+        8,
+        1,
+        3,
+        2,
+        4,
+        5,
+        7,
+        9,
+        6
+      ],
+      [
+        9,
+        5,
+        6,
+        7,
+        3,
+        8,
+        2,
+        4,
+        1
+      ],
+      [
+        7,
+        4,
+        2,
+        6,
+        9,
+        1,
+        5,
+        8,
+        3
+      ],
+      [
+        2,
+        7,
+        8,
+        5,
+        6,
+        4,
+        1,
+        3,
+        9
+      ],
+      [
+        5,
+        3,
+        9,
+        1,
+        8,
+        2,
+        4,
+        6,
+        7
+      ],
+      [
+        1,
+        6,
+        4,
+        9,
+        7,
+        3,
+        8,
+        2,
+        5
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "FUN",
+        "clue": "Enjoyable"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 4,
+        "answer": "UNIT",
+        "clue": "Single item, or a measure"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "NOVEL",
+        "clue": "Long fictional book"
+      },
+      {
+        "id": "4down",
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "direction": "down",
+        "length": 3,
+        "answer": "GEL",
+        "clue": "Styling product for hair"
+      },
+      {
+        "id": "5across",
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "NOSE",
+        "clue": "Organ used for smelling"
+      },
+      {
+        "id": "6down",
+        "number": 6,
+        "row": 1,
+        "col": 3,
+        "direction": "down",
+        "length": 4,
+        "answer": "SAME",
+        "clue": "Identical"
+      },
+      {
+        "id": "7across",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "RIVAL",
+        "clue": "Competitor"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "down",
+        "length": 3,
+        "answer": "RIM",
+        "clue": "Outer edge"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "ITEM",
+        "clue": "Individual object"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "LEG",
+        "clue": "Limb used for walking"
+      }
+    ],
+    "solution_grid": [
+      [
+        "F",
+        "U",
+        "N",
+        "#",
+        "G"
+      ],
+      [
+        "#",
+        "N",
+        "O",
+        "S",
+        "E"
+      ],
+      [
+        "R",
+        "I",
+        "V",
+        "A",
+        "L"
+      ],
+      [
+        "I",
+        "T",
+        "E",
+        "M",
+        "#"
+      ],
+      [
+        "M",
+        "#",
+        "L",
+        "E",
+        "G"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Season after winter; also Coiled metal device (6)",
+        "answer": "SPRING",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Season after winter\" and \"Coiled metal device\" are definitions of SPRING."
+      },
+      {
+        "clue": "Quick punch, or a vaccine shot, scrambled: abj (3)",
+        "answer": "JAB",
+        "wordplay_type": "anagram",
+        "explanation": "\"abj\" is an anagram of JAB (the word \"scrambled\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Tops the body, holds the brain, found within the announcer read the evening headlines (4)",
+        "answer": "HEAD",
+        "wordplay_type": "hidden_word",
+        "explanation": "HEAD is hidden in \"the announcer read the evening headlines\" (letters 27-30 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Main stem of a tree; also Storage compartment of a car (5)",
+        "answer": "TRUNK",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Main stem of a tree\" and \"Storage compartment of a car\" are definitions of TRUNK."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "___light",
+        "words": [
+          "MOON",
+          "SUN",
+          "DAY",
+          "LIME"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Farm animals",
+        "words": [
+          "COW",
+          "PIG",
+          "SHEEP",
+          "GOAT"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Kitchen appliances",
+        "words": [
+          "OVEN",
+          "TOASTER",
+          "BLENDER",
+          "FRIDGE"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "School subjects",
+        "words": [
+          "MATH",
+          "SCIENCE",
+          "HISTORY",
+          "ART"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
