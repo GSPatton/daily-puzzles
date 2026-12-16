@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-16",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        1
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        6,
+        0,
+        9,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        4,
+        0,
+        7,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        9,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        5,
+        4
+      ],
+      [
+        2,
+        3,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        6,
+        0,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        5,
+        0,
+        6,
+        0,
+        7
+      ]
+    ],
+    "solution": [
+      [
+        7,
+        6,
+        3,
+        4,
+        2,
+        5,
+        8,
+        9,
+        1
+      ],
+      [
+        1,
+        9,
+        5,
+        3,
+        7,
+        8,
+        4,
+        6,
+        2
+      ],
+      [
+        8,
+        2,
+        4,
+        6,
+        1,
+        9,
+        5,
+        7,
+        3
+      ],
+      [
+        3,
+        5,
+        8,
+        9,
+        4,
+        2,
+        7,
+        1,
+        6
+      ],
+      [
+        4,
+        1,
+        9,
+        5,
+        6,
+        7,
+        2,
+        3,
+        8
+      ],
+      [
+        6,
+        7,
+        2,
+        8,
+        3,
+        1,
+        9,
+        5,
+        4
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        9,
+        4,
+        1,
+        8,
+        5
+      ],
+      [
+        5,
+        4,
+        7,
+        1,
+        8,
+        6,
+        3,
+        2,
+        9
+      ],
+      [
+        9,
+        8,
+        1,
+        2,
+        5,
+        3,
+        6,
+        4,
+        7
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1down",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "down",
+        "length": 3,
+        "answer": "BUS",
+        "clue": "Vehicle for public transport"
+      },
+      {
+        "id": "2across",
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "HEN",
+        "clue": "Female chicken"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "HEAVY",
+        "clue": "Weighing a lot"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "direction": "down",
+        "length": 4,
+        "answer": "EDGE",
+        "clue": "Outer boundary"
+      },
+      {
+        "id": "4across",
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "USED",
+        "clue": "Not new"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "direction": "down",
+        "length": 4,
+        "answer": "STOP",
+        "clue": "To cease moving"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "STAGE",
+        "clue": "Platform for performances"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 4,
+        "direction": "down",
+        "length": 3,
+        "answer": "ERA",
+        "clue": "Distinct period of time"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "OVER",
+        "clue": "Above, or finished"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "SPY",
+        "clue": "Secret agent"
+      }
+    ],
+    "solution_grid": [
+      [
+        "B",
+        "#",
+        "H",
+        "E",
+        "N"
+      ],
+      [
+        "U",
+        "S",
+        "E",
+        "D",
+        "#"
+      ],
+      [
+        "S",
+        "T",
+        "A",
+        "G",
+        "E"
+      ],
+      [
+        "#",
+        "O",
+        "V",
+        "E",
+        "R"
+      ],
+      [
+        "S",
+        "P",
+        "Y",
+        "#",
+        "A"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Disgusting, or a total amount, gone wrong: grsso (5)",
+        "answer": "GROSS",
+        "wordplay_type": "anagram",
+        "explanation": "\"grsso\" is an anagram of GROSS (the word \"gone wrong\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "A sports trainer; also A long-distance bus (5)",
+        "answer": "COACH",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"A sports trainer\" and \"A long-distance bus\" are definitions of COACH."
+      },
+      {
+        "clue": "Land next to the sea, found within the coastal region faced heavy rain (5)",
+        "answer": "COAST",
+        "wordplay_type": "hidden_word",
+        "explanation": "COAST is hidden in \"the coastal region faced heavy rain\" (letters 4-8 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Green ground cover, all over the place: gassr (5)",
+        "answer": "GRASS",
+        "wordplay_type": "anagram",
+        "explanation": "\"gassr\" is an anagram of GRASS (the word \"all over the place\" signals the letters are rearranged)."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Zodiac signs",
+        "words": [
+          "ARIES",
+          "TAURUS",
+          "GEMINI",
+          "LEO"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Bodies of water",
+        "words": [
+          "LAKE",
+          "RIVER",
+          "POND",
+          "STREAM"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Musical instruments",
+        "words": [
+          "PIANO",
+          "VIOLIN",
+          "GUITAR",
+          "TRUMPET"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Card suits",
+        "words": [
+          "HEARTS",
+          "CLUBS",
+          "SPADES",
+          "DIAMONDS"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
