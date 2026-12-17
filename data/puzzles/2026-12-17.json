@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-17",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        9,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        7,
+        6
+      ],
+      [
+        0,
+        0,
+        6,
+        1,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        3,
+        8,
+        0,
+        7,
+        2,
+        0
+      ],
+      [
+        7,
+        0,
+        3,
+        0,
+        9,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        1,
+        0,
+        2,
+        8,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        8,
+        7,
+        1,
+        6,
+        5,
+        4,
+        9,
+        3,
+        2
+      ],
+      [
+        4,
+        3,
+        5,
+        8,
+        2,
+        9,
+        1,
+        7,
+        6
+      ],
+      [
+        2,
+        9,
+        6,
+        1,
+        3,
+        7,
+        8,
+        5,
+        4
+      ],
+      [
+        1,
+        6,
+        4,
+        3,
+        8,
+        5,
+        7,
+        2,
+        9
+      ],
+      [
+        7,
+        2,
+        3,
+        4,
+        9,
+        6,
+        5,
+        1,
+        8
+      ],
+      [
+        9,
+        5,
+        8,
+        2,
+        7,
+        1,
+        6,
+        4,
+        3
+      ],
+      [
+        3,
+        1,
+        2,
+        5,
+        6,
+        8,
+        4,
+        9,
+        7
+      ],
+      [
+        5,
+        8,
+        7,
+        9,
+        4,
+        2,
+        3,
+        6,
+        1
+      ],
+      [
+        6,
+        4,
+        9,
+        7,
+        1,
+        3,
+        2,
+        8,
+        5
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "GYM",
+        "clue": "Place to work out"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 4,
+        "answer": "YEAR",
+        "clue": "365 days"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "MANGO",
+        "clue": "Sweet tropical fruit"
+      },
+      {
+        "id": "4down",
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "direction": "down",
+        "length": 3,
+        "answer": "GEL",
+        "clue": "Styling product for hair"
+      },
+      {
+        "id": "5across",
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "EASE",
+        "clue": "Freedom from difficulty"
+      },
+      {
+        "id": "6down",
+        "number": 6,
+        "row": 1,
+        "col": 3,
+        "direction": "down",
+        "length": 4,
+        "answer": "SEED",
+        "clue": "Plant's beginning"
+      },
+      {
+        "id": "7across",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "PANEL",
+        "clue": "Flat section, or a discussion group"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "down",
+        "length": 3,
+        "answer": "PUP",
+        "clue": "Baby dog"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "URGE",
+        "clue": "Strong desire"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "ODD",
+        "clue": "Strange, or not even"
+      }
+    ],
+    "solution_grid": [
+      [
+        "G",
+        "Y",
+        "M",
+        "#",
+        "G"
+      ],
+      [
+        "#",
+        "E",
+        "A",
+        "S",
+        "E"
+      ],
+      [
+        "P",
+        "A",
+        "N",
+        "E",
+        "L"
+      ],
+      [
+        "U",
+        "R",
+        "G",
+        "E",
+        "#"
+      ],
+      [
+        "P",
+        "#",
+        "O",
+        "D",
+        "D"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Joint between torso and leg, part of the captain steered the ship carefully (3)",
+        "answer": "HIP",
+        "wordplay_type": "hidden_word",
+        "explanation": "HIP is hidden in \"the captain steered the ship carefully\" (letters 22-24 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Wet, sticky earth, rearranged: udm (3)",
+        "answer": "MUD",
+        "wordplay_type": "anagram",
+        "explanation": "\"udm\" is an anagram of MUD (the word \"rearranged\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Small stick for lighting fire; also Contest between two teams (5)",
+        "answer": "MATCH",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Small stick for lighting fire\" and \"Contest between two teams\" are definitions of MATCH."
+      },
+      {
+        "clue": "Reddish corrosion on metal, part of a gentle breeze rustled the curtains (4)",
+        "answer": "RUST",
+        "wordplay_type": "hidden_word",
+        "explanation": "RUST is hidden in \"a gentle breeze rustled the curtains\" (letters 14-17 of the phrase with spaces removed)."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Varieties of tea",
+        "words": [
+          "GREEN",
+          "BLACK",
+          "HERBAL",
+          "CHAI"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Continents",
+        "words": [
+          "ASIA",
+          "AFRICA",
+          "EUROPE",
+          "OCEANIA"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Types of pasta",
+        "words": [
+          "PENNE",
+          "FUSILLI",
+          "SPAGHETTI",
+          "RAVIOLI"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Types of ___storm",
+        "words": [
+          "THUNDER",
+          "SAND",
+          "SNOW",
+          "FIRE"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
