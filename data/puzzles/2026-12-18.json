@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-18",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        0,
+        3,
+        6,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        7,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        5,
+        3,
+        2
+      ],
+      [
+        8,
+        0,
+        1,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        3,
+        6,
+        9,
+        2,
+        0,
+        1,
+        7,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        6,
+        2,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        1,
+        9,
+        3,
+        6,
+        5,
+        2,
+        8,
+        4,
+        7
+      ],
+      [
+        7,
+        2,
+        5,
+        8,
+        3,
+        4,
+        6,
+        9,
+        1
+      ],
+      [
+        6,
+        4,
+        8,
+        7,
+        9,
+        1,
+        5,
+        3,
+        2
+      ],
+      [
+        8,
+        7,
+        1,
+        4,
+        6,
+        3,
+        9,
+        2,
+        5
+      ],
+      [
+        9,
+        5,
+        2,
+        1,
+        7,
+        8,
+        3,
+        6,
+        4
+      ],
+      [
+        4,
+        3,
+        6,
+        9,
+        2,
+        5,
+        1,
+        7,
+        8
+      ],
+      [
+        2,
+        1,
+        9,
+        3,
+        8,
+        7,
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        4,
+        2,
+        1,
+        9,
+        7,
+        8,
+        3
+      ],
+      [
+        3,
+        8,
+        7,
+        5,
+        4,
+        6,
+        2,
+        1,
+        9
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "PLAN",
+        "clue": "Scheme for the future"
+      },
+      {
+        "id": "1down",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "down",
+        "length": 4,
+        "answer": "POST",
+        "clue": "Mail, or an upright pole"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 3,
+        "answer": "LIP",
+        "clue": "Edge of the mouth"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "ALIVE",
+        "clue": "Living"
+      },
+      {
+        "id": "4across",
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "OIL",
+        "clue": "Slippery liquid used for cooking or fuel"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "direction": "down",
+        "length": 4,
+        "answer": "BEND",
+        "clue": "To curve"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "SPICE",
+        "clue": "Flavorful seasoning"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 3,
+        "direction": "down",
+        "length": 3,
+        "answer": "CAR",
+        "clue": "Vehicle with four wheels"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "VAN",
+        "clue": "Boxy vehicle for hauling"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "HERD",
+        "clue": "Group of grazing animals"
+      }
+    ],
+    "solution_grid": [
+      [
+        "P",
+        "L",
+        "A",
+        "N",
+        "#"
+      ],
+      [
+        "O",
+        "I",
+        "L",
+        "#",
+        "B"
+      ],
+      [
+        "S",
+        "P",
+        "I",
+        "C",
+        "E"
+      ],
+      [
+        "T",
+        "#",
+        "V",
+        "A",
+        "N"
+      ],
+      [
+        "#",
+        "H",
+        "E",
+        "R",
+        "D"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "To rush forward; also A fee, or a criminal accusation (6)",
+        "answer": "CHARGE",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"To rush forward\" and \"A fee, or a criminal accusation\" are definitions of CHARGE."
+      },
+      {
+        "clue": "Free from danger, or a lockbox, all over the place: asfe (4)",
+        "answer": "SAFE",
+        "wordplay_type": "anagram",
+        "explanation": "\"asfe\" is an anagram of SAFE (the word \"all over the place\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "To postpone, some of a sudden storm delayed the flight (5)",
+        "answer": "DELAY",
+        "wordplay_type": "hidden_word",
+        "explanation": "DELAY is hidden in \"a sudden storm delayed the flight\" (letters 13-17 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Financial institution; also Edge of a river (4)",
+        "answer": "BANK",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Financial institution\" and \"Edge of a river\" are definitions of BANK."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Types of clouds",
+        "words": [
+          "CUMULUS",
+          "STRATUS",
+          "CIRRUS",
+          "NIMBUS"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Types of pasta",
+        "words": [
+          "PENNE",
+          "FUSILLI",
+          "SPAGHETTI",
+          "RAVIOLI"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "School subjects",
+        "words": [
+          "MATH",
+          "SCIENCE",
+          "HISTORY",
+          "ART"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Types of shoes",
+        "words": [
+          "SNEAKER",
+          "SANDAL",
+          "BOOT",
+          "LOAFER"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
