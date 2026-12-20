@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-20",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        0,
+        4,
+        8,
+        0,
+        0,
+        1,
+        0,
+        7
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        5,
+        4,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        6,
+        4,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        3,
+        0,
+        7,
+        6
+      ],
+      [
+        0,
+        0,
+        8,
+        9,
+        6,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        4,
+        3,
+        6,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        6,
+        2,
+        4,
+        8,
+        3,
+        9,
+        1,
+        5,
+        7
+      ],
+      [
+        8,
+        5,
+        3,
+        7,
+        1,
+        6,
+        9,
+        4,
+        2
+      ],
+      [
+        7,
+        1,
+        9,
+        2,
+        5,
+        4,
+        6,
+        8,
+        3
+      ],
+      [
+        3,
+        8,
+        1,
+        6,
+        4,
+        7,
+        2,
+        9,
+        5
+      ],
+      [
+        2,
+        4,
+        5,
+        3,
+        9,
+        8,
+        7,
+        6,
+        1
+      ],
+      [
+        9,
+        6,
+        7,
+        1,
+        2,
+        5,
+        4,
+        3,
+        8
+      ],
+      [
+        1,
+        9,
+        2,
+        4,
+        8,
+        3,
+        5,
+        7,
+        6
+      ],
+      [
+        5,
+        7,
+        8,
+        9,
+        6,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        4,
+        3,
+        6,
+        5,
+        7,
+        2,
+        8,
+        1,
+        9
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "STAR",
+        "clue": "Twinkling object in the night sky"
+      },
+      {
+        "id": "1down",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "down",
+        "length": 4,
+        "answer": "SOUP",
+        "clue": "Warm liquid dish, often with vegetables"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 3,
+        "answer": "TIN",
+        "clue": "Silvery metal, or a small can"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "ALIVE",
+        "clue": "Living"
+      },
+      {
+        "id": "4across",
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "OIL",
+        "clue": "Slippery liquid used for cooking or fuel"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "direction": "down",
+        "length": 4,
+        "answer": "SENT",
+        "clue": "Past tense of send"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "UNITE",
+        "clue": "To join together"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 3,
+        "direction": "down",
+        "length": 3,
+        "answer": "TAX",
+        "clue": "Mandatory payment to the government"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "VAN",
+        "clue": "Boxy vehicle for hauling"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "TEXT",
+        "clue": "Written words, or a phone message"
+      }
+    ],
+    "solution_grid": [
+      [
+        "S",
+        "T",
+        "A",
+        "R",
+        "#"
+      ],
+      [
+        "O",
+        "I",
+        "L",
+        "#",
+        "S"
+      ],
+      [
+        "U",
+        "N",
+        "I",
+        "T",
+        "E"
+      ],
+      [
+        "P",
+        "#",
+        "V",
+        "A",
+        "N"
+      ],
+      [
+        "#",
+        "T",
+        "E",
+        "X",
+        "T"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Not smooth, found within a curious raccoon rummaged through the trash (5)",
+        "answer": "ROUGH",
+        "wordplay_type": "hidden_word",
+        "explanation": "ROUGH is hidden in \"a curious raccoon rummaged through the trash\" (letters 26-30 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Large wading bird; also Machine for lifting heavy objects (5)",
+        "answer": "CRANE",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Large wading bird\" and \"Machine for lifting heavy objects\" are definitions of CRANE."
+      },
+      {
+        "clue": "Place to stay overnight, rearranged: oelht (5)",
+        "answer": "HOTEL",
+        "wordplay_type": "anagram",
+        "explanation": "\"oelht\" is an anagram of HOTEL (the word \"rearranged\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Colored liquid used for art, buried in a talented painter displayed her canvases (5)",
+        "answer": "PAINT",
+        "wordplay_type": "hidden_word",
+        "explanation": "PAINT is hidden in \"a talented painter displayed her canvases\" (letters 10-14 of the phrase with spaces removed)."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Big cats",
+        "words": [
+          "LION",
+          "TIGER",
+          "LEOPARD",
+          "CHEETAH"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Chess pieces",
+        "words": [
+          "KING",
+          "QUEEN",
+          "BISHOP",
+          "KNIGHT"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Zodiac signs",
+        "words": [
+          "ARIES",
+          "TAURUS",
+          "GEMINI",
+          "LEO"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Types of dance",
+        "words": [
+          "TANGO",
+          "WALTZ",
+          "SALSA",
+          "FOXTROT"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
