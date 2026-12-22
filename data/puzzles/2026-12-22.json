@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-22",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        1,
+        0,
+        0,
+        4,
+        8,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        3,
+        0,
+        5,
+        1,
+        0,
+        0,
+        0,
+        6,
+        8
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        3,
+        1,
+        8,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        8,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        6,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        8,
+        5,
+        4,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        1,
+        2,
+        6,
+        4,
+        8,
+        5,
+        9,
+        3,
+        7
+      ],
+      [
+        3,
+        4,
+        5,
+        1,
+        7,
+        9,
+        2,
+        6,
+        8
+      ],
+      [
+        8,
+        9,
+        7,
+        2,
+        6,
+        3,
+        1,
+        4,
+        5
+      ],
+      [
+        9,
+        7,
+        4,
+        3,
+        1,
+        8,
+        5,
+        2,
+        6
+      ],
+      [
+        6,
+        1,
+        8,
+        5,
+        4,
+        2,
+        7,
+        9,
+        3
+      ],
+      [
+        2,
+        5,
+        3,
+        7,
+        9,
+        6,
+        4,
+        8,
+        1
+      ],
+      [
+        4,
+        3,
+        1,
+        6,
+        2,
+        7,
+        8,
+        5,
+        9
+      ],
+      [
+        7,
+        6,
+        9,
+        8,
+        5,
+        4,
+        3,
+        1,
+        2
+      ],
+      [
+        5,
+        8,
+        2,
+        9,
+        3,
+        1,
+        6,
+        7,
+        4
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "DIM",
+        "clue": "Not bright"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 4,
+        "answer": "IDEA",
+        "clue": "A thought or plan"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "MARSH",
+        "clue": "Wet, swampy land"
+      },
+      {
+        "id": "4down",
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "direction": "down",
+        "length": 3,
+        "answer": "WAY",
+        "clue": "Route or method"
+      },
+      {
+        "id": "5across",
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "DATA",
+        "clue": "Information, especially digital"
+      },
+      {
+        "id": "6down",
+        "number": 6,
+        "row": 1,
+        "col": 3,
+        "direction": "down",
+        "length": 4,
+        "answer": "TREE",
+        "clue": "Tall plant with a trunk"
+      },
+      {
+        "id": "7across",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "BERRY",
+        "clue": "Small juicy fruit"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "down",
+        "length": 3,
+        "answer": "BED",
+        "clue": "Where you sleep"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "EASE",
+        "clue": "Freedom from difficulty"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "HEN",
+        "clue": "Female chicken"
+      }
+    ],
+    "solution_grid": [
+      [
+        "D",
+        "I",
+        "M",
+        "#",
+        "W"
+      ],
+      [
+        "#",
+        "D",
+        "A",
+        "T",
+        "A"
+      ],
+      [
+        "B",
+        "E",
+        "R",
+        "R",
+        "Y"
+      ],
+      [
+        "E",
+        "A",
+        "S",
+        "E",
+        "#"
+      ],
+      [
+        "D",
+        "#",
+        "H",
+        "E",
+        "N"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Feeling of embarrassment, scrambled: mseha (5)",
+        "answer": "SHAME",
+        "wordplay_type": "anagram",
+        "explanation": "\"mseha\" is an anagram of SHAME (the word \"scrambled\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Twinkling night-sky object; also A famous celebrity (4)",
+        "answer": "STAR",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Twinkling night-sky object\" and \"A famous celebrity\" are definitions of STAR."
+      },
+      {
+        "clue": "Story, found within a talented painter displayed her canvases (4)",
+        "answer": "TALE",
+        "wordplay_type": "hidden_word",
+        "explanation": "TALE is hidden in \"a talented painter displayed her canvases\" (letters 2-5 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Paper money, all over the place: sach (4)",
+        "answer": "CASH",
+        "wordplay_type": "anagram",
+        "explanation": "\"sach\" is an anagram of CASH (the word \"all over the place\" signals the letters are rearranged)."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Board games",
+        "words": [
+          "CHESS",
+          "MONOPOLY",
+          "SCRABBLE",
+          "CLUEDO"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Kitchen appliances",
+        "words": [
+          "OVEN",
+          "TOASTER",
+          "BLENDER",
+          "FRIDGE"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Types of shoes",
+        "words": [
+          "SNEAKER",
+          "SANDAL",
+          "BOOT",
+          "LOAFER"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Precious gems",
+        "words": [
+          "RUBY",
+          "EMERALD",
+          "SAPPHIRE",
+          "TOPAZ"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
