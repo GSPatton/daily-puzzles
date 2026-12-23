@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-23",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        9,
+        0,
+        3,
+        2,
+        0,
+        5,
+        1,
+        7,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        9,
+        0,
+        1,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        6,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        8,
+        0,
+        0,
+        3,
+        2,
+        0,
+        4
+      ],
+      [
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        7
+      ]
+    ],
+    "solution": [
+      [
+        9,
+        4,
+        3,
+        2,
+        8,
+        5,
+        1,
+        7,
+        6
+      ],
+      [
+        2,
+        8,
+        6,
+        9,
+        7,
+        1,
+        4,
+        5,
+        3
+      ],
+      [
+        7,
+        1,
+        5,
+        4,
+        3,
+        6,
+        8,
+        9,
+        2
+      ],
+      [
+        5,
+        6,
+        9,
+        1,
+        4,
+        7,
+        3,
+        2,
+        8
+      ],
+      [
+        3,
+        7,
+        4,
+        8,
+        5,
+        2,
+        9,
+        6,
+        1
+      ],
+      [
+        8,
+        2,
+        1,
+        3,
+        6,
+        9,
+        7,
+        4,
+        5
+      ],
+      [
+        6,
+        5,
+        8,
+        7,
+        9,
+        3,
+        2,
+        1,
+        4
+      ],
+      [
+        1,
+        3,
+        7,
+        6,
+        2,
+        4,
+        5,
+        8,
+        9
+      ],
+      [
+        4,
+        9,
+        2,
+        5,
+        1,
+        8,
+        6,
+        3,
+        7
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "SUN",
+        "clue": "Star at the center of our solar system"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 4,
+        "answer": "UNIT",
+        "clue": "Single item, or a measure"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "NOVEL",
+        "clue": "Long fictional book"
+      },
+      {
+        "id": "4down",
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "direction": "down",
+        "length": 3,
+        "answer": "GEL",
+        "clue": "Styling product for hair"
+      },
+      {
+        "id": "5across",
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "NOSE",
+        "clue": "Organ used for smelling"
+      },
+      {
+        "id": "6down",
+        "number": 6,
+        "row": 1,
+        "col": 3,
+        "direction": "down",
+        "length": 4,
+        "answer": "SAME",
+        "clue": "Identical"
+      },
+      {
+        "id": "7across",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "RIVAL",
+        "clue": "Competitor"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "down",
+        "length": 3,
+        "answer": "RIB",
+        "clue": "Curved bone in the chest"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "ITEM",
+        "clue": "Individual object"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "LEG",
+        "clue": "Limb used for walking"
+      }
+    ],
+    "solution_grid": [
+      [
+        "S",
+        "U",
+        "N",
+        "#",
+        "G"
+      ],
+      [
+        "#",
+        "N",
+        "O",
+        "S",
+        "E"
+      ],
+      [
+        "R",
+        "I",
+        "V",
+        "A",
+        "L"
+      ],
+      [
+        "I",
+        "T",
+        "E",
+        "M",
+        "#"
+      ],
+      [
+        "B",
+        "#",
+        "L",
+        "E",
+        "G"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Round dish for food; also To roll a ball at pins or a wicket (4)",
+        "answer": "BOWL",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Round dish for food\" and \"To roll a ball at pins or a wicket\" are definitions of BOWL."
+      },
+      {
+        "clue": "Opens a lock, in a mess: eky (3)",
+        "answer": "KEY",
+        "wordplay_type": "anagram",
+        "explanation": "\"eky\" is an anagram of KEY (the word \"in a mess\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Religious sister, held in an unexpected guest arrived at noon (3)",
+        "answer": "NUN",
+        "wordplay_type": "hidden_word",
+        "explanation": "NUN is hidden in \"an unexpected guest arrived at noon\" (letters 2-4 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "A narrative tale; also One level of a building (5)",
+        "answer": "STORY",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"A narrative tale\" and \"One level of a building\" are definitions of STORY."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Ocean creatures",
+        "words": [
+          "WHALE",
+          "SHARK",
+          "OCTOPUS",
+          "DOLPHIN"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Types of hats",
+        "words": [
+          "FEDORA",
+          "BERET",
+          "BEANIE",
+          "SOMBRERO"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Insects",
+        "words": [
+          "BEETLE",
+          "CRICKET",
+          "MANTIS",
+          "MOTH"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Types of shoes",
+        "words": [
+          "SNEAKER",
+          "SANDAL",
+          "BOOT",
+          "LOAFER"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
