@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-26",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        8,
+        2,
+        4,
+        0,
+        5,
+        1,
+        0,
+        6
+      ],
+      [
+        0,
+        5,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        9,
+        0,
+        0,
+        0,
+        5,
+        8,
+        3
+      ],
+      [
+        6,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        3,
+        0,
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        8,
+        9,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        3,
+        8,
+        2,
+        4,
+        9,
+        5,
+        1,
+        7,
+        6
+      ],
+      [
+        1,
+        5,
+        7,
+        3,
+        8,
+        6,
+        9,
+        4,
+        2
+      ],
+      [
+        4,
+        6,
+        9,
+        1,
+        2,
+        7,
+        5,
+        8,
+        3
+      ],
+      [
+        6,
+        7,
+        4,
+        9,
+        5,
+        1,
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        9,
+        1,
+        8,
+        6,
+        3,
+        4,
+        5,
+        7
+      ],
+      [
+        8,
+        3,
+        5,
+        2,
+        7,
+        4,
+        6,
+        1,
+        9
+      ],
+      [
+        5,
+        2,
+        8,
+        7,
+        4,
+        9,
+        3,
+        6,
+        1
+      ],
+      [
+        9,
+        1,
+        6,
+        5,
+        3,
+        8,
+        7,
+        2,
+        4
+      ],
+      [
+        7,
+        4,
+        3,
+        6,
+        1,
+        2,
+        8,
+        9,
+        5
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "STAY",
+        "clue": "To remain"
+      },
+      {
+        "id": "1down",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "down",
+        "length": 4,
+        "answer": "SPOT",
+        "clue": "Small mark, or a location"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 3,
+        "answer": "TAN",
+        "clue": "Brown skin tone from the sun"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "ALIVE",
+        "clue": "Living"
+      },
+      {
+        "id": "4across",
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "PAL",
+        "clue": "Friend"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "direction": "down",
+        "length": 4,
+        "answer": "ONTO",
+        "clue": "On top of"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "ONION",
+        "clue": "Layered pungent vegetable"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 3,
+        "direction": "down",
+        "length": 3,
+        "answer": "OAR",
+        "clue": "Paddle used to row a boat"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "VAT",
+        "clue": "Large tank for liquid"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "HERO",
+        "clue": "Brave central character"
+      }
+    ],
+    "solution_grid": [
+      [
+        "S",
+        "T",
+        "A",
+        "Y",
+        "#"
+      ],
+      [
+        "P",
+        "A",
+        "L",
+        "#",
+        "O"
+      ],
+      [
+        "O",
+        "N",
+        "I",
+        "O",
+        "N"
+      ],
+      [
+        "T",
+        "#",
+        "V",
+        "A",
+        "T"
+      ],
+      [
+        "#",
+        "H",
+        "E",
+        "R",
+        "O"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Stone; also To sway back and forth (4)",
+        "answer": "ROCK",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Stone\" and \"To sway back and forth\" are definitions of ROCK."
+      },
+      {
+        "clue": "Free of dirt, some of the volunteers cleaned up the park (5)",
+        "answer": "CLEAN",
+        "wordplay_type": "hidden_word",
+        "explanation": "CLEAN is hidden in \"the volunteers cleaned up the park\" (letters 14-18 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "King of the jungle, rearranged: onil (4)",
+        "answer": "LION",
+        "wordplay_type": "anagram",
+        "explanation": "\"onil\" is an anagram of LION (the word \"rearranged\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Large wading bird; also Machine for lifting heavy objects (5)",
+        "answer": "CRANE",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Large wading bird\" and \"Machine for lifting heavy objects\" are definitions of CRANE."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Chess pieces",
+        "words": [
+          "KING",
+          "QUEEN",
+          "BISHOP",
+          "KNIGHT"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Kitchen appliances",
+        "words": [
+          "OVEN",
+          "TOASTER",
+          "BLENDER",
+          "FRIDGE"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Board games",
+        "words": [
+          "CHESS",
+          "MONOPOLY",
+          "SCRABBLE",
+          "CLUEDO"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Types of ___storm",
+        "words": [
+          "THUNDER",
+          "SAND",
+          "SNOW",
+          "FIRE"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
