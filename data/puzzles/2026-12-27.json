@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-27",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        9,
+        8,
+        4,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        7,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        6,
+        0,
+        0,
+        0,
+        5,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        2,
+        8,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        7,
+        9,
+        6,
+        0,
+        1
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        6,
+        0,
+        3,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        9,
+        8,
+        5,
+        6,
+        1,
+        3,
+        7,
+        4,
+        2
+      ],
+      [
+        7,
+        2,
+        3,
+        9,
+        8,
+        4,
+        1,
+        6,
+        5
+      ],
+      [
+        1,
+        6,
+        4,
+        7,
+        2,
+        5,
+        3,
+        9,
+        8
+      ],
+      [
+        8,
+        7,
+        9,
+        5,
+        3,
+        2,
+        4,
+        1,
+        6
+      ],
+      [
+        2,
+        4,
+        6,
+        8,
+        9,
+        1,
+        5,
+        7,
+        3
+      ],
+      [
+        3,
+        5,
+        1,
+        4,
+        6,
+        7,
+        2,
+        8,
+        9
+      ],
+      [
+        6,
+        1,
+        7,
+        3,
+        5,
+        8,
+        9,
+        2,
+        4
+      ],
+      [
+        4,
+        3,
+        8,
+        2,
+        7,
+        9,
+        6,
+        5,
+        1
+      ],
+      [
+        5,
+        9,
+        2,
+        1,
+        4,
+        6,
+        8,
+        3,
+        7
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "STAY",
+        "clue": "To remain"
+      },
+      {
+        "id": "1down",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "down",
+        "length": 4,
+        "answer": "SOUP",
+        "clue": "Warm liquid dish, often with vegetables"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 3,
+        "answer": "TIN",
+        "clue": "Silvery metal, or a small can"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "ALIVE",
+        "clue": "Living"
+      },
+      {
+        "id": "4across",
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "OIL",
+        "clue": "Slippery liquid used for cooking or fuel"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "direction": "down",
+        "length": 4,
+        "answer": "ONTO",
+        "clue": "On top of"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "UNION",
+        "clue": "Joining together, or a worker's group"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 3,
+        "direction": "down",
+        "length": 3,
+        "answer": "OAR",
+        "clue": "Paddle used to row a boat"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "VAT",
+        "clue": "Large tank for liquid"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "HERO",
+        "clue": "Brave central character"
+      }
+    ],
+    "solution_grid": [
+      [
+        "S",
+        "T",
+        "A",
+        "Y",
+        "#"
+      ],
+      [
+        "O",
+        "I",
+        "L",
+        "#",
+        "O"
+      ],
+      [
+        "U",
+        "N",
+        "I",
+        "O",
+        "N"
+      ],
+      [
+        "P",
+        "#",
+        "V",
+        "A",
+        "T"
+      ],
+      [
+        "#",
+        "H",
+        "E",
+        "R",
+        "O"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Fearsome ocean predator, scrambled: skrha (5)",
+        "answer": "SHARK",
+        "wordplay_type": "anagram",
+        "explanation": "\"skrha\" is an anagram of SHARK (the word \"scrambled\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Sports equipment for tennis; also Loud disturbing noise (6)",
+        "answer": "RACKET",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Sports equipment for tennis\" and \"Loud disturbing noise\" are definitions of RACKET."
+      },
+      {
+        "clue": "Female chicken, held in the librarian organized the new arrivals (3)",
+        "answer": "HEN",
+        "wordplay_type": "hidden_word",
+        "explanation": "HEN is hidden in \"the librarian organized the new arrivals\" (letters 23-25 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Sweet treat, oddly arranged: andyc (5)",
+        "answer": "CANDY",
+        "wordplay_type": "anagram",
+        "explanation": "\"andyc\" is an anagram of CANDY (the word \"oddly arranged\" signals the letters are rearranged)."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Units of time",
+        "words": [
+          "SECOND",
+          "MINUTE",
+          "HOUR",
+          "WEEK"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Kitchen utensils",
+        "words": [
+          "SPATULA",
+          "WHISK",
+          "LADLE",
+          "TONGS"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Types of shoes",
+        "words": [
+          "SNEAKER",
+          "SANDAL",
+          "BOOT",
+          "LOAFER"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Ocean creatures",
+        "words": [
+          "WHALE",
+          "SHARK",
+          "OCTOPUS",
+          "DOLPHIN"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
