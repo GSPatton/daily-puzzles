@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-28",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        0,
+        3,
+        2,
+        1,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        7,
+        0,
+        6,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        9,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        7,
+        0,
+        9,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        9,
+        4,
+        0
+      ],
+      [
+        8,
+        1,
+        7,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        7,
+        0,
+        5,
+        0,
+        1
+      ]
+    ],
+    "solution": [
+      [
+        7,
+        4,
+        3,
+        2,
+        1,
+        6,
+        8,
+        9,
+        5
+      ],
+      [
+        9,
+        8,
+        5,
+        3,
+        4,
+        7,
+        1,
+        6,
+        2
+      ],
+      [
+        2,
+        6,
+        1,
+        5,
+        9,
+        8,
+        3,
+        7,
+        4
+      ],
+      [
+        5,
+        3,
+        4,
+        7,
+        6,
+        9,
+        2,
+        1,
+        8
+      ],
+      [
+        1,
+        7,
+        9,
+        4,
+        8,
+        2,
+        6,
+        5,
+        3
+      ],
+      [
+        6,
+        2,
+        8,
+        1,
+        5,
+        3,
+        9,
+        4,
+        7
+      ],
+      [
+        8,
+        1,
+        7,
+        6,
+        2,
+        5,
+        4,
+        3,
+        9
+      ],
+      [
+        4,
+        5,
+        2,
+        9,
+        3,
+        1,
+        7,
+        8,
+        6
+      ],
+      [
+        3,
+        9,
+        6,
+        8,
+        7,
+        4,
+        5,
+        2,
+        1
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "SAFE",
+        "clue": "Free from danger, or a lockbox"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "ALONE",
+        "clue": "By oneself"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "direction": "down",
+        "length": 3,
+        "answer": "FAN",
+        "clue": "Device that cools you off"
+      },
+      {
+        "id": "4down",
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "direction": "down",
+        "length": 4,
+        "answer": "EDGE",
+        "clue": "Outer boundary"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 0,
+        "direction": "down",
+        "length": 4,
+        "answer": "MASS",
+        "clue": "Large body of matter"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 1,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "LAD",
+        "clue": "Young man"
+      },
+      {
+        "id": "7across",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "ALONG",
+        "clue": "In line with"
+      },
+      {
+        "id": "8down",
+        "number": 8,
+        "row": 2,
+        "col": 1,
+        "direction": "down",
+        "length": 3,
+        "answer": "LIT",
+        "clue": "Turned on, or past tense of light"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 3,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "SIN",
+        "clue": "Immoral act"
+      },
+      {
+        "id": "10across",
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "STEM",
+        "clue": "Plant's main stalk"
+      }
+    ],
+    "solution_grid": [
+      [
+        "#",
+        "S",
+        "A",
+        "F",
+        "E"
+      ],
+      [
+        "M",
+        "#",
+        "L",
+        "A",
+        "D"
+      ],
+      [
+        "A",
+        "L",
+        "O",
+        "N",
+        "G"
+      ],
+      [
+        "S",
+        "I",
+        "N",
+        "#",
+        "E"
+      ],
+      [
+        "S",
+        "T",
+        "E",
+        "M",
+        "#"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "The earth's surface; also Past tense of grind (6)",
+        "answer": "GROUND",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"The earth's surface\" and \"Past tense of grind\" are definitions of GROUND."
+      },
+      {
+        "clue": "Small rug, found within the drama teacher praised the actors (3)",
+        "answer": "MAT",
+        "wordplay_type": "hidden_word",
+        "explanation": "MAT is hidden in \"the drama teacher praised the actors\" (letters 7-9 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Young child, or to tease, shuffled: dki (3)",
+        "answer": "KID",
+        "wordplay_type": "anagram",
+        "explanation": "\"dki\" is an anagram of KID (the word \"shuffled\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Sports equipment for tennis; also Loud disturbing noise (6)",
+        "answer": "RACKET",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Sports equipment for tennis\" and \"Loud disturbing noise\" are definitions of RACKET."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "___light",
+        "words": [
+          "MOON",
+          "SUN",
+          "DAY",
+          "LIME"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Card suits",
+        "words": [
+          "HEARTS",
+          "CLUBS",
+          "SPADES",
+          "DIAMONDS"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Colors",
+        "words": [
+          "RED",
+          "BLUE",
+          "YELLOW",
+          "PURPLE"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Musical instruments",
+        "words": [
+          "PIANO",
+          "VIOLIN",
+          "GUITAR",
+          "TRUMPET"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
