@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-29",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        0,
+        4,
+        0,
+        2,
+        3,
+        0,
+        0,
+        6,
+        5
+      ],
+      [
+        3,
+        0,
+        5,
+        0,
+        0,
+        7,
+        2,
+        9,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        8,
+        0,
+        0,
+        0,
+        5,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        4,
+        0,
+        9
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        5,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        4
+      ],
+      [
+        5,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        6,
+        5,
+        0,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        7,
+        4,
+        9,
+        2,
+        3,
+        1,
+        8,
+        6,
+        5
+      ],
+      [
+        3,
+        8,
+        5,
+        6,
+        4,
+        7,
+        2,
+        9,
+        1
+      ],
+      [
+        2,
+        1,
+        6,
+        5,
+        9,
+        8,
+        3,
+        4,
+        7
+      ],
+      [
+        9,
+        3,
+        8,
+        4,
+        1,
+        2,
+        5,
+        7,
+        6
+      ],
+      [
+        1,
+        5,
+        7,
+        3,
+        8,
+        6,
+        4,
+        2,
+        9
+      ],
+      [
+        4,
+        6,
+        2,
+        7,
+        5,
+        9,
+        1,
+        8,
+        3
+      ],
+      [
+        6,
+        2,
+        1,
+        8,
+        7,
+        3,
+        9,
+        5,
+        4
+      ],
+      [
+        5,
+        7,
+        3,
+        9,
+        2,
+        4,
+        6,
+        1,
+        8
+      ],
+      [
+        8,
+        9,
+        4,
+        1,
+        6,
+        5,
+        7,
+        3,
+        2
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1across",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "BUN",
+        "clue": "Round bread roll"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "direction": "down",
+        "length": 4,
+        "answer": "UNIT",
+        "clue": "Single item, or a measure"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "NOVEL",
+        "clue": "Long fictional book"
+      },
+      {
+        "id": "4down",
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "direction": "down",
+        "length": 3,
+        "answer": "GEL",
+        "clue": "Styling product for hair"
+      },
+      {
+        "id": "5across",
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "NOSE",
+        "clue": "Organ used for smelling"
+      },
+      {
+        "id": "6down",
+        "number": 6,
+        "row": 1,
+        "col": 3,
+        "direction": "down",
+        "length": 4,
+        "answer": "SAME",
+        "clue": "Identical"
+      },
+      {
+        "id": "7across",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "RIVAL",
+        "clue": "Competitor"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "direction": "down",
+        "length": 3,
+        "answer": "RIB",
+        "clue": "Curved bone in the chest"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "ITEM",
+        "clue": "Individual object"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "LEG",
+        "clue": "Limb used for walking"
+      }
+    ],
+    "solution_grid": [
+      [
+        "B",
+        "U",
+        "N",
+        "#",
+        "G"
+      ],
+      [
+        "#",
+        "N",
+        "O",
+        "S",
+        "E"
+      ],
+      [
+        "R",
+        "I",
+        "V",
+        "A",
+        "L"
+      ],
+      [
+        "I",
+        "T",
+        "E",
+        "M",
+        "#"
+      ],
+      [
+        "B",
+        "#",
+        "L",
+        "E",
+        "G"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "Main stem of a tree; also Storage compartment of a car (5)",
+        "answer": "TRUNK",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Main stem of a tree\" and \"Storage compartment of a car\" are definitions of TRUNK."
+      },
+      {
+        "clue": "Sly, bushy-tailed animal, confused: xfo (3)",
+        "answer": "FOX",
+        "wordplay_type": "anagram",
+        "explanation": "\"xfo\" is an anagram of FOX (the word \"confused\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Harbor for ships, part of a consumer report on new gadgets (4)",
+        "answer": "PORT",
+        "wordplay_type": "hidden_word",
+        "explanation": "PORT is hidden in \"a consumer report on new gadgets\" (letters 12-15 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Tree's outer covering; also Sound a dog makes (4)",
+        "answer": "BARK",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Tree's outer covering\" and \"Sound a dog makes\" are definitions of BARK."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Big cats",
+        "words": [
+          "LION",
+          "TIGER",
+          "LEOPARD",
+          "CHEETAH"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Types of shoes",
+        "words": [
+          "SNEAKER",
+          "SANDAL",
+          "BOOT",
+          "LOAFER"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Farm animals",
+        "words": [
+          "COW",
+          "PIG",
+          "SHEEP",
+          "GOAT"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Types of dance",
+        "words": [
+          "TANGO",
+          "WALTZ",
+          "SALSA",
+          "FOXTROT"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
