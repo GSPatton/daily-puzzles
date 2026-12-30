@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-30",
+  "sudoku": {
+    "type": "sudoku",
+    "difficulty": "medium",
+    "puzzle": [
+      [
+        3,
+        4,
+        0,
+        0,
+        0,
+        5,
+        9,
+        7,
+        6
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        1,
+        5
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        8,
+        0,
+        3,
+        5,
+        6,
+        7,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        7,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        6,
+        0,
+        3,
+        0,
+        9,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        3,
+        4,
+        8,
+        2,
+        1,
+        5,
+        9,
+        7,
+        6
+      ],
+      [
+        5,
+        1,
+        7,
+        8,
+        6,
+        9,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        6,
+        9,
+        4,
+        3,
+        7,
+        8,
+        1,
+        5
+      ],
+      [
+        7,
+        2,
+        3,
+        1,
+        8,
+        4,
+        6,
+        5,
+        9
+      ],
+      [
+        6,
+        5,
+        4,
+        7,
+        9,
+        2,
+        1,
+        8,
+        3
+      ],
+      [
+        9,
+        8,
+        1,
+        3,
+        5,
+        6,
+        7,
+        4,
+        2
+      ],
+      [
+        4,
+        9,
+        6,
+        5,
+        7,
+        1,
+        3,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        5,
+        9,
+        2,
+        8,
+        4,
+        6,
+        7
+      ],
+      [
+        8,
+        7,
+        2,
+        6,
+        4,
+        3,
+        5,
+        9,
+        1
+      ]
+    ],
+    "givens_count": 30
+  },
+  "mini_crossword": {
+    "type": "mini_crossword",
+    "size": 5,
+    "black_squares": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "entries": [
+      {
+        "id": "1down",
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "direction": "down",
+        "length": 3,
+        "answer": "TEN",
+        "clue": "Number after nine"
+      },
+      {
+        "id": "2across",
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "direction": "across",
+        "length": 3,
+        "answer": "RIM",
+        "clue": "Outer edge"
+      },
+      {
+        "id": "2down",
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "direction": "down",
+        "length": 5,
+        "answer": "RIVAL",
+        "clue": "Competitor"
+      },
+      {
+        "id": "3down",
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "direction": "down",
+        "length": 4,
+        "answer": "ITEM",
+        "clue": "Individual object"
+      },
+      {
+        "id": "4across",
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "direction": "across",
+        "length": 4,
+        "answer": "EDIT",
+        "clue": "To revise text"
+      },
+      {
+        "id": "5down",
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "direction": "down",
+        "length": 4,
+        "answer": "DOSE",
+        "clue": "Measured amount of medicine"
+      },
+      {
+        "id": "6across",
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "direction": "across",
+        "length": 5,
+        "answer": "NOVEL",
+        "clue": "Long fictional book"
+      },
+      {
+        "id": "7down",
+        "number": 7,
+        "row": 2,
+        "col": 4,
+        "direction": "down",
+        "length": 3,
+        "answer": "LEG",
+        "clue": "Limb used for walking"
+      },
+      {
+        "id": "8across",
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "direction": "across",
+        "length": 4,
+        "answer": "SAME",
+        "clue": "Identical"
+      },
+      {
+        "id": "9across",
+        "number": 9,
+        "row": 4,
+        "col": 0,
+        "direction": "across",
+        "length": 3,
+        "answer": "GEL",
+        "clue": "Styling product for hair"
+      }
+    ],
+    "solution_grid": [
+      [
+        "T",
+        "#",
+        "R",
+        "I",
+        "M"
+      ],
+      [
+        "E",
+        "D",
+        "I",
+        "T",
+        "#"
+      ],
+      [
+        "N",
+        "O",
+        "V",
+        "E",
+        "L"
+      ],
+      [
+        "#",
+        "S",
+        "A",
+        "M",
+        "E"
+      ],
+      [
+        "G",
+        "E",
+        "L",
+        "#",
+        "G"
+      ]
+    ]
+  },
+  "cryptic_clues": {
+    "type": "cryptic_clues",
+    "clues": [
+      {
+        "clue": "A platform for performing; also A phase in a process (5)",
+        "answer": "STAGE",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"A platform for performing\" and \"A phase in a process\" are definitions of STAGE."
+      },
+      {
+        "clue": "Place to see wild animals, scrambled: ozo (3)",
+        "answer": "ZOO",
+        "wordplay_type": "anagram",
+        "explanation": "\"ozo\" is an anagram of ZOO (the word \"scrambled\" signals the letters are rearranged)."
+      },
+      {
+        "clue": "Verified truth, part of several factors influenced the decision (4)",
+        "answer": "FACT",
+        "wordplay_type": "hidden_word",
+        "explanation": "FACT is hidden in \"several factors influenced the decision\" (letters 8-11 of the phrase with spaces removed)."
+      },
+      {
+        "clue": "Tree's outer covering; also Sound a dog makes (4)",
+        "answer": "BARK",
+        "wordplay_type": "double_definition",
+        "explanation": "Both \"Tree's outer covering\" and \"Sound a dog makes\" are definitions of BARK."
+      }
+    ]
+  },
+  "connections": {
+    "type": "connections",
+    "groups": [
+      {
+        "category": "Card suits",
+        "words": [
+          "HEARTS",
+          "CLUBS",
+          "SPADES",
+          "DIAMONDS"
+        ],
+        "tier": "yellow"
+      },
+      {
+        "category": "Types of dance",
+        "words": [
+          "TANGO",
+          "WALTZ",
+          "SALSA",
+          "FOXTROT"
+        ],
+        "tier": "green"
+      },
+      {
+        "category": "Citrus fruits",
+        "words": [
+          "ORANGE",
+          "GRAPEFRUIT",
+          "LEMON",
+          "TANGERINE"
+        ],
+        "tier": "blue"
+      },
+      {
+        "category": "Insects",
+        "words": [
+          "BEETLE",
+          "CRICKET",
+          "MANTIS",
+          "MOTH"
+        ],
+        "tier": "purple"
+      }
+    ]
+  }
+}
